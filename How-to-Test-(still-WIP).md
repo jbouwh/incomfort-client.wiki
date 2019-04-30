@@ -1,7 +1,7 @@
 ### How to test this library
 
 1. Download/Install the latest version
-```python
+```bash
   mkdir -p ~/intouch-test
   cd ~/intouch-test
 
@@ -12,12 +12,12 @@
 ```
 
 2. Run the CLI
-```python
+```bash
   HOSTNAME=192.168.0.200
   python intouchclient/__init__.py ${HOSTNAME}
 ```
 
 If you want to add the latest version of the library:
-```python
+```bash
   pip install git+https://github.com/zxdavb/intouch-client.git
 ```
